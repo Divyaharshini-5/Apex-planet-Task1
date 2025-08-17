@@ -1,0 +1,88 @@
+/* Body and Background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+/* Section Styling */
+section {
+  padding: 30px;
+  background-color: #ffffffc9;
+  margin: 20px auto;
+  width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+p {
+  line-height: 1.6;
+}
+
+/* Image */
+img {
+  width: 300px;
+  border-radius: 10px;
+  margin-top: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Links */
+a {
+  color: #ff4e50;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #ff6e7f;
+  text-decoration: underline;
+}
+
+/* Button */
+button {
+  padding: 12px 25px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 114, 255, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  box-shadow: 0 4px 20px rgba(255, 117, 140, 0.4);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #fcb69f;
+  font-style: italic;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  color: #444;
+}
